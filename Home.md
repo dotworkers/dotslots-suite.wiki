@@ -6,4 +6,4 @@
     1. [Get balance](https://github.com/dotworkers/dotslots-suite/wiki/3.1.-Get-balance)
     2. [Debit transactions](https://github.com/dotworkers/dotslots-suite/wiki/3.2.-Debit-transactions)
     3. [Credit transactions](https://github.com/dotworkers/dotslots-suite/wiki/3.3.-Credit-transactions)
-4. [Appex] (https://github.com/dotworkers/dotslots-suite/wiki/4.-Appendix)
+4. [Appex](https://github.com/dotworkers/dotslots-suite/wiki/4.-Appendix)
