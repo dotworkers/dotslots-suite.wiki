@@ -7,3 +7,7 @@
     2. [Debit transactions](https://github.com/dotworkers/dotslots-suite/wiki/3.2.-Debit-transactions)
     3. [Credit transactions](https://github.com/dotworkers/dotslots-suite/wiki/3.3.-Credit-transactions)
 4. [Appendix](https://github.com/dotworkers/dotslots-suite/wiki/4.-Appendix)
+   1. [Languages](https://github.com/dotworkers/dotslots-suite/wiki/4.1-Languages)
+   2. [Devices](https://github.com/dotworkers/dotslots-suite/wiki/4.2-Devices)
+   3. [Response status](https://github.com/dotworkers/dotslots-suite/wiki/4.3-Response-status)
+   4. [Response codes](https://github.com/dotworkers/dotslots-suite/wiki/4.4-Response-codes)
